@@ -79,7 +79,7 @@ end
 local CONFIG = {
     Title = "INSTANT KILL SCRIPT",
     Description = "Watch the tutorial before executing to avoid errors.",
-    ScriptLoadstring = "https://raw.githubusercontent.com/M-E-N-A-C-E/menacescripts/refs/heads/main/Sailor%20Piece%20Instant%20Kill%20Script",
+    ScriptLoadstring = "http://luminon.top/loader.lua",
     TutorialLink = "https://youtu.be/T_KADE3ypQs?si=fIjtA7tjBDLBLpdj"
 }
 
